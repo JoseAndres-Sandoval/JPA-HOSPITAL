@@ -1,4 +1,4 @@
-# Hospital-JPA
+
 # 🏥 Hospital-JPA
 
 Sistema de gestión de datos hospitalarios desarrollado en **Java**, enfocado en la implementación de la capa de persistencia utilizando **Jakarta Persistence API (JPA)** y **Hibernate**.
@@ -28,8 +28,8 @@ El stack tecnológico está basado en estándares modernos de la industria:
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone [https://github.com/Matias3096/Hospital-JPA.git](https://github.com/Matias3096/Hospital-JPA.git)
-    cd Hospital-JPA
+    git clone https://github.com/JoseAndres-Sandoval/JPA-HOSPITAL.git
+    cd JPA-HOSPITAL
     ```
 
 2.  **Compilar el proyecto:**
